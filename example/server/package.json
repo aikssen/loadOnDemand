@@ -14,7 +14,7 @@
     "url": "git://github.com/andygrom/loadondemand.git"
   },
   "dependencies": {
-	"express" : "3.2.1", 
+	"express" : "4.22.0", 
 	"ejs" : "*"
   },
   "_id": "loadOnDemandExample@0.0.1"
